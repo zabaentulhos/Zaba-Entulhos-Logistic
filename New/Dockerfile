@@ -2,19 +2,23 @@ FROM node:20-alpine
 
 WORKDIR /app
 
-# Copia files
+# Copy package manifests first for better layer caching
 COPY package*.json ./
 COPY backend/package*.json ./backend/
 COPY frontend/package*.json ./frontend/
 
-# Install dependencies
+# Install all dependencies (root + workspaces)
 RUN npm ci
 
-# Build frontend
+# Copy all source files
+COPY backend/ ./backend/
+COPY frontend/ ./frontend/
+
+# Build frontend (outputs to frontend/dist/)
 RUN npm run build -w frontend
 
 # Expose port
 EXPOSE 3333
 
-# Start backend (que vai servir frontend estático)
+# Start backend (serves the built frontend as static files)
 CMD ["npm", "run", "start", "-w", "backend"]
