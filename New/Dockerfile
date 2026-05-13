@@ -1,6 +1,7 @@
 FROM node:20-alpine
 
-WORKDIR /app
+# Set workdir to match the monorepo root at New/
+WORKDIR /app/New
 
 # Copy package manifests first for better layer caching
 COPY package*.json ./
