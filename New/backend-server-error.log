@@ -1,0 +1,84 @@
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+HttpError: Nao foi possivel localizar este endereco. Revise o texto informado.
+    at geocodeAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:32:11)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at async previewAddress (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingService.js:46:20)
+    at async getAddressPreview (file:///C:/Users/cauem/Desktop/Zaba_Entulhos/New/backend/src/modules/geocoding/geocodingController.js:11:21) {
+  statusCode: 400
+}
+npm error Lifecycle script `start` failed with error:
+npm error code 4294967295
+npm error path C:\Users\cauem\Desktop\Zaba_Entulhos\New\backend
+npm error workspace zaba-entulhos-backend@1.0.0
+npm error location C:\Users\cauem\Desktop\Zaba_Entulhos\New\backend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c node src/server.js

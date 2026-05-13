@@ -1,0 +1,12 @@
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Access-Control-Allow-Origin: http://localhost:5173
+Vary: Origin
+Content-Type: application/pdf
+Content-Disposition: attachment; filename="OS-20260404-4E9AC2.pdf"
+Content-Length: 4729
+ETag: W/"1279-3xUYpTLKurw/KZhXYgM8+DPJN3E"
+Date: Sat, 04 Apr 2026 19:46:49 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+

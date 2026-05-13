@@ -1,0 +1,56 @@
+<svg width="1400" height="760" viewBox="0 0 1400 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgShell" x1="208" y1="132" x2="1184" y2="612" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#17110B"/>
+      <stop offset="1" stop-color="#090807"/>
+    </linearGradient>
+    <linearGradient id="greenText" x1="378" y1="214" x2="888" y2="378" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8FF72"/>
+      <stop offset="1" stop-color="#2A9400"/>
+    </linearGradient>
+    <linearGradient id="orangeArc" x1="190" y1="238" x2="1188" y2="552" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB800"/>
+      <stop offset="0.55" stop-color="#FF7B00"/>
+      <stop offset="1" stop-color="#FF5A00"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="320" y1="466" x2="1046" y2="516" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFC53A"/>
+      <stop offset="1" stop-color="#FF8A00"/>
+    </linearGradient>
+    <filter id="shadow" x="114" y="104" width="1176" height="574" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <path d="M244 276C244 188.187 315.187 117 403 117H937C1024.81 117 1096 188.187 1096 276V354C1096 441.813 1024.81 513 937 513H403C315.187 513 244 441.813 244 354V276Z" fill="url(#bgShell)" stroke="#FF7A00" stroke-width="14"/>
+    <path d="M201 329C230 229 310 160 408 139" stroke="url(#orangeArc)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M1138 298C1111 398 1031 470 932 490" stroke="url(#orangeArc)" stroke-width="24" stroke-linecap="round"/>
+    <path d="M247 454C277 509 342 550 410 560" stroke="#3AA400" stroke-width="16" stroke-linecap="round"/>
+    <path d="M1088 174C1058 120 994 80 927 71" stroke="#3AA400" stroke-width="16" stroke-linecap="round"/>
+
+    <text x="360" y="324" fill="url(#greenText)" font-size="174" font-family="Arial Black, Arial, sans-serif" font-weight="900" letter-spacing="8">ZABA</text>
+    <text x="354" y="430" fill="#FAFAFA" font-size="112" font-family="Arial Black, Arial, sans-serif" font-weight="900" letter-spacing="4">ENTULHOS</text>
+
+    <rect x="318" y="462" width="724" height="70" rx="16" fill="url(#goldBar)" stroke="#B25100" stroke-width="6"/>
+    <text x="360" y="511" fill="#17110B" font-size="40" font-family="Arial Black, Arial, sans-serif" font-weight="900">COLETAS EM TAMBORES DE 200L</text>
+
+    <rect x="364" y="545" width="554" height="76" rx="24" fill="#F7F5F0" stroke="#D6C8B0" stroke-width="5"/>
+    <circle cx="411" cy="583" r="30" fill="#2FA900" stroke="#0A6A18" stroke-width="6"/>
+    <path d="M399 570C403 567 408 566 412 566C425 566 435 576 435 589C435 602 425 612 412 612C408 612 403 611 399 608L385 612L389 598C386 593 385 590 385 585C385 578 390 573 399 570Z" fill="white"/>
+    <path d="M404 580C409 588 415 592 424 595" stroke="#2FA900" stroke-width="6" stroke-linecap="round"/>
+    <text x="457" y="598" fill="#1E6B12" font-size="54" font-family="Arial Black, Arial, sans-serif" font-weight="900">(11) 91798-2038</text>
+
+    <circle cx="558" cy="139" r="46" fill="#FF7B00" stroke="#A44000" stroke-width="8"/>
+    <circle cx="652" cy="139" r="46" fill="#FF7B00" stroke="#A44000" stroke-width="8"/>
+    <rect x="521" y="92" width="74" height="60" rx="12" fill="#D35D00"/>
+    <rect x="615" y="92" width="74" height="60" rx="12" fill="#D35D00"/>
+    <path d="M334 224L436 180L408 262L334 224Z" fill="#7CCC15" stroke="#579C0F" stroke-width="6"/>
+    <path d="M350 230L420 201" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <path d="M717 608C748 571 782 542 820 523" stroke="#FF6A00" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="702" cy="650" r="36" fill="#2EA500" stroke="#0E6A1A" stroke-width="8"/>
+    <path d="M684 653H721" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <path d="M691 638C698 628 708 626 716 632" stroke="white" stroke-width="8" stroke-linecap="round"/>
+    <path d="M691 668C698 676 708 678 716 672" stroke="white" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

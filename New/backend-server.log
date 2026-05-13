@@ -1,0 +1,11 @@
+
+> zaba-entulhos-backend@1.0.0 start
+> node src/server.js
+
+API rodando em http://localhost:3333 com banco em memoria
+Evento pronto para integracao com WhatsApp: { evento: 'servico.criado', pedido: 'OS-20260404-46F63F' }
+Servico agendado para automacao futura: { evento: 'servico.agendado', dataEntrega: 2026-04-10T00:00:00.000Z }
+Evento pronto para integracao com WhatsApp: { evento: 'servico.criado', pedido: 'OS-20260404-BFEBF1' }
+Servico agendado para automacao futura: { evento: 'servico.agendado', dataEntrega: 2026-04-04T00:00:00.000Z }
+Evento pronto para integracao com WhatsApp: { evento: 'servico.criado', pedido: 'OS-20260404-3DBA8D' }
+Servico agendado para automacao futura: { evento: 'servico.agendado', dataEntrega: 2026-04-04T00:00:00.000Z }
